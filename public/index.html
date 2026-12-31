@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lunora – Dresses for every occasion</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F1DDD8;--page:#fff7f4;--card:#F5F1ED;--ink:#211E1C;--mut:#6B625D;--blush:#E8C8BE;--tan:#E8C8BE;--taupe:#C7B5A9;--mocha:#A98F82;--gold:#D6A93D;--line:#DFC9C1;--chip:#FAF9F7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:400 15px/1.55 Jost,system-ui,sans-serif}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;margin:0;letter-spacing:.01em}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.02}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:22px}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}:focus-visible{outline:2px solid var(--mocha);outline-offset:2px}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}.mut{color:var(--mut)}
+.bar{background:var(--blush);text-align:center;padding:8px;font-size:13px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:20px;height:68px}
+.logo{height:52px;width:52px;border-radius:50%;background:var(--chip)}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Cormorant Garamond",serif;font-size:24px;letter-spacing:.28em}
+nav{display:flex;gap:22px;flex:1;overflow-x:auto}nav a{white-space:nowrap;padding:4px 0;border-bottom:2px solid transparent}nav a.on{border-color:var(--mocha)}
+.ic{background:none;border:0;padding:6px;position:relative;font-size:18px}.ic b{position:absolute;top:-2px;right:-4px;background:var(--ink);color:#FAF9F7;border-radius:9px;font-size:11px;min-width:17px;height:17px;line-height:17px;text-align:center}
+.srch{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:7px 14px;width:170px}
+.btn{white-space:nowrap;background:var(--ink);color:#FAF9F7;border:0;border-radius:24px;padding:11px 24px;font-weight:500}.btn:hover{background:#3a3532}
+.btn.o{background:transparent;border:1px solid var(--ink);color:var(--ink)}.btn.o:hover{background:var(--card)}
+.hero{position:relative;display:flex;align-items:center;min-height:clamp(380px,38vw,560px);padding:0;background:var(--blush) url('images/hero.png') right center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,247,244,.7),rgba(255,247,244,0) 55%)}
+.hero .w{position:relative;width:100%}
+.hero .txt{max-width:460px}
+.hero h1{font-size:clamp(36px,5vw,64px)}
+.moon{width:min(360px,80%);aspect-ratio:1;border-radius:50%;box-shadow:inset 46px -10px 0 0 var(--tan);justify-self:center;display:grid;place-items:center}
+.moon svg{width:46%;color:var(--ink)}
+section{padding:44px 0}.grid{display:grid;gap:18px}
+.cats{grid-template-columns:repeat(5,1fr)}.prods{grid-template-columns:repeat(4,1fr)}
+.cat{background:var(--card);border-radius:16px;padding:22px 10px 14px;text-align:center;border:0}.cat svg{width:56px;height:70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}
+.pic{background:var(--card);display:grid;place-items:center;aspect-ratio:4/5;cursor:pointer;overflow:hidden;position:relative}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}.pic svg{width:52%}
+.card .in{padding:12px 14px 14px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.heart{position:absolute;top:10px;right:10px;background:var(--card);border:0;border-radius:50%;width:34px;height:34px}
+.tag{position:absolute;top:10px;left:10px;background:var(--card);border-radius:12px;font-size:12px;padding:2px 10px}
+.dots span{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px;border:1px solid var(--line)}
+.band{background:var(--blush);text-align:center;padding:42px 20px}
+.shop{display:grid;grid-template-columns:230px 1fr;gap:28px}
+.f h4{margin:16px 0 8px;font-weight:500}.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:5px 13px}.chip.on{background:var(--ink);color:#FAF9F7;border-color:var(--ink)}
+.sw{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);padding:0}.sw.on{border-color:var(--ink)}
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:36px}.pd .pic{aspect-ratio:4/5;border-radius:16px;cursor:default}.pd .pic svg{width:44%}
+.price{font-size:22px;margin:6px 0 14px}
+.sel{display:grid;gap:12px;margin:14px 0}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:var(--bg);z-index:40;padding:20px;transform:translateX(100%);transition:transform .25s;overflow:auto;box-shadow:-8px 0 30px rgba(0,0,0,.15)}
+.drawer.open{transform:none}
+.it{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.it .t{width:56px;height:70px;background:var(--blush);border-radius:8px;display:grid;place-items:center}.it .t svg{width:60%}
+.q button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:var(--card)}
+input,select{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.tot{display:flex;justify-content:space-between;padding:4px 0}.tot.g{font-weight:500;font-size:18px;border-top:1px solid var(--line);margin-top:8px;padding-top:10px}
+.form{display:grid;gap:12px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:24px;z-index:60;transition:transform .25s}.toast.on{transform:translate(-50%,0)}
+footer{background:var(--bg);border-top:1px solid var(--line);padding:32px 0;margin-top:30px;color:var(--mut)}
+.fg{grid-template-columns:repeat(4,1fr)}.tst{grid-template-columns:repeat(3,1fr)}
+.pill{font-size:13px;color:var(--mut);margin-top:6px}
+@media(max-width:820px){.pd,.shop{grid-template-columns:1fr}.cats{grid-template-columns:repeat(2,1fr)}.prods{grid-template-columns:repeat(2,1fr)}.fg,.tst{grid-template-columns:1fr}.srch{display:none}.brand span{display:none}.hero{min-height:0;align-items:flex-start;padding:36px 0 300px;background-size:auto 300px;background-position:80% bottom}.hero::before{display:none}.moon{width:200px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><symbol id="dr" viewBox="0 0 100 130"><path fill="currentColor" d="M38 6h5l7 14 7-14h5l-2 34 7 5 17 78q-33 9-66 0l17-78 7-5z"/></symbol></svg>
+<div class="bar">Free delivery over ₹2,999 · Use code LUNORA10 for 10% off</div>
+<header><div class="w hd">
+<a href="#/" class="brand"><img class="logo" alt="Lunora logo" src="images/nologo.png"><span>LUNORA</span></a>
+<nav id="nav"></nav>
+<input class="srch" id="q" placeholder="Search dresses" aria-label="Search" onkeydown="if(event.key=='Enter'){F.q=this.value;F.cat='all';go('#/shop')}">
+<button class="ic" aria-label="Wishlist" onclick="go('#/wishlist')">♡<b id="wc">0</b></button>
+<button class="ic" aria-label="Cart" onclick="drawer(1)">🛍<b id="cc">0</b></button>
+</div></header>
+<main id="app"></main>
+<aside class="drawer" id="dw" aria-label="Cart"></aside>
+<div class="toast" id="ts"></div>
+<footer><div class="w grid fg"><div><div class="serif" style="font-size:22px;color:var(--ink)">Lunora</div>Dresses for casual days, work weeks, parties and festivals.</div><div>Shop<br>Casual · Office · Party · Ethnic</div><div>Help<br>Shipping · Returns · Size guide</div><div>Stay in touch<br><input placeholder="Email address" aria-label="Email"></div></div></footer>
+<script>
+/* Products come from the server (see load() below). Add a hex value here for each new colour name. */
+const COLOURS={Sand:'#d9bfae',Blush:'#e8d3c7',Mocha:'#a98b78',Charcoal:'#2b2b2b',Taupe:'#b8a08f',Stone:'#cdbfb3',Clay:'#c8ab9b',Camel:'#c9a27e',Rosewood:'#b58a7c',Peach:'#e5b7b0',Champagne:'#ecdcc6',Cocoa:'#6f4e42',Sage:'#A8B5A2','Powder Blue':'#AAB4D6','Dusty Rose':'#C98F9B',Ivory:'#F8F3E7',Navy:'#263B59',
+Cream:'#F5F1ED',
+Olive:'#7D8060',
+Beige:'#E8DCCB',
+Raspberry:'#C2185B',
+Emerald:'#246B5A',
+Burgundy:'#7A263A',
+Plum:'#70465F',
+Teal:'#2F9C9A',
+Silver:'#C7C7C7',
+RoseGold:'#B97872',
+Wine:'#6E2636',
+Bronze:'#9A6A45',
+'Midnight Navy':'#263B59',
+Mustard:'#C49A3A',
+Red:'#B83232',
+Mauve:'#A77B8B',
+Plum: '#70465F',
+Mint: '#A9C7B5',
+Coral: '#D9827B',
+Lavender: '#B8A8C9',
+Black:'#211E1C',
+'Deep Teal': '#2F6F73',};
+const CN=Object.fromEntries(Object.entries(COLOURS).map(([n,x])=>[x,n]));
+let P=[];
+async function api(url,body){
+  const r=await fetch(url,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:undefined);
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(d.error||'Something went wrong. Please try again.');
+  return d;
+}
+const bad=el=>{el.outerHTML=dress(el.dataset.c)};
+const pic=(p,i)=>{const s=p.imgs[p.cn[i]];return s?`<img src="${encodeURI(s)}" data-c="${p.c[i]}" onerror="bad(this)" alt="${p.n}" style="width:100%;height:100%;object-fit:cover">`:dress(p.c[i])};
+const SZ=['XS','S','M','L','XL'],CATS=[['all','All dresses'],['casual','Casual wear'],['office','Office wear'],['party','Party wear'],['ethnic','Ethnic wear'],['new','New arrivals']];
+let F={cat:'all',size:'',color:'',max:7000,q:'',sort:'rec'},cart=[],wish=new Set(),coupon=null,sel={},S={st:'',oc:'',bud:''};
+const $=s=>document.querySelector(s),inr=n=>'₹'+n.toLocaleString('en-IN'),dress=(c,w)=>`<svg style="color:${c}" ${w?`width="${w}"`:''} viewBox="0 0 100 130"><use href="#dr"/></svg>`;
+const go=h=>{drawer(0);if(location.hash==h)render();else location.hash=h},toast=m=>{const t=$('#ts');t.textContent=m;t.classList.add('on');clearTimeout(t.k);t.k=setTimeout(()=>t.classList.remove('on'),1800)};
+function card(p){return`<div class="card"><div class="pic" onclick="go('#/p/${p.id}')">${pic(p,0)}</div>${p.nw?'<span class="tag">New</span>':''}<button class="heart" aria-label="Wishlist" onclick="tw(${p.id})">${wish.has(p.id)?'♥':'♡'}</button><div class="in"><div class="row"><a href="#/p/${p.id}">${p.n}</a><b>${inr(p.p)}</b></div><div class="pill" style="margin:2px 0 0"><span style="color:var(--gold)">★</span> ${p.r}</div><div class="row" style="margin-top:8px"><span class="dots">${p.c.map(x=>`<span style="background:${x}"></span>`).join('')}</span><button class="chip" onclick="add(${p.id},'M',${0})">Quick add</button></div>${p.why?`<div class="pill">${p.why}</div>`:''}</div></div>`}
+function tw(id){wish.has(id)?wish.delete(id):wish.add(id);toast(wish.has(id)?'Saved to wishlist':'Removed from wishlist');render()}
+function add(id,s,ci){const p=P.find(x=>x.id==id),c=p.c[ci||0],cn=p.cn[ci||0],k=cart.find(i=>i.id==id&&i.s==s&&i.cn==cn);k?k.q++:cart.push({id,s,c,cn,q:1});toast('Added to cart');render();recheck()}
+function tot(){const sub=cart.reduce((a,i)=>a+P.find(x=>x.id==i.id).p*i.q,0);let d=0;if(coupon)d=coupon.d;const sh=sub&&sub-d<2999?149:0;return{sub,d,sh,t:sub-d+sh}}
+function drawer(o){const d=$('#dw');d.classList.toggle('open',!!o);if(!o)return;const T=tot();d.innerHTML=`<div class="row"><h3>Your cart</h3><button class="ic" onclick="drawer(0)" aria-label="Close">✕</button></div>${cart.length?cart.map((i,x)=>{const p=P.find(y=>y.id==i.id);return`<div class="it"><div class="t">${dress(i.c)}</div><div style="flex:1"><div>${p.n}</div><div class="mut">${i.cn} · ${i.s}</div><div class="q row" style="justify-content:flex-start;margin-top:6px"><button onclick="qty(${x},-1)">−</button>${i.q}<button onclick="qty(${x},1)">+</button></div></div><b>${inr(p.p*i.q)}</b></div>`}).join('')+`<div class="row" style="margin:14px 0"><input id="cp" placeholder="Coupon code" aria-label="Coupon"><button class="btn o" onclick="cpn()">Apply</button></div><div class="tot"><span>Subtotal</span>${inr(T.sub)}</div>${T.d?`<div class="tot"><span>Discount</span>−${inr(T.d)}</div>`:''}<div class="tot"><span>Delivery</span>${T.sh?inr(T.sh):'Free'}</div><div class="tot g"><span>Total</span>${inr(T.t)}</div><button class="btn" style="width:100%;margin-top:14px" onclick="go('#/checkout')">Checkout</button>`:`<p class="mut">Your cart is empty. Start with our new arrivals.</p><button class="btn" onclick="go('#/shop')">Shop dresses</button>`}`}
+function qty(x,d){cart[x].q+=d;if(cart[x].q<1)cart.splice(x,1);render();drawer(1);recheck()}
+const subtotal=()=>cart.reduce((a,i)=>a+P.find(x=>x.id==i.id).p*i.q,0);
+async function checkCoupon(code){
+  const r=await api('/api/coupons/validate',{code,subtotal:subtotal()});
+  coupon={code:r.code,d:r.discount};
+}
+async function cpn(){
+  const v=$('#cp').value.trim();
+  try{if(!v){coupon=null}else{await checkCoupon(v);toast('Coupon applied')}}catch(e){coupon=null;toast(e.message)}
+  drawer(1);
+}
+// the discount depends on the cart, so ask the server again after every change
+async function recheck(){
+  if(!coupon)return;
+  try{await checkCoupon(coupon.code)}catch(e){coupon=null;toast(e.message)}
+  if($('#dw').classList.contains('open'))drawer(1);
+  if(location.hash=='#/checkout')toast(coupon?'Cart updated':'Coupon removed');
+}
+function home(){const nw=P.filter(p=>p.nw).slice(0,4);return`<div class="hero"><div class="w"><div class="txt"><h1>Dressed for every moment</h1><p style="font-size:18px;max-width:440px" class="mut">Casual, office, party and ethnic dresses, chosen for how you actually spend your days.</p><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px"><button class="btn" onclick="go('#/shop')">Shop dresses</button><button class="btn o" onclick="go('#/style')">Find your style</button></div></div></div></div>
+<section><div class="w"><h2>Shop by occasion</h2><div class="grid cats" style="margin-top:20px">${CATS.slice(1).map((c,i)=>`<button class="cat" onclick="F.cat='${c[0]}';F.q='';go('#/shop')">${dress(['#c9a27e','#c8ab9b','#b58a7c','#6f4e42','#a98b78'][i])}<div class="serif" style="font-size:20px">${c[1]}</div></button>`).join('')}</div></div></section>
+<section style="padding-top:0"><div class="w"><h2>New arrivals</h2><div class="grid prods" style="margin-top:20px">${nw.map(card).join('')}</div></div></section>
+<div class="band"><h2>Not sure what to wear?</h2><p class="mut">Tell us your style, the occasion and your budget. We'll pick for you.</p><button class="btn" onclick="go('#/style')">Find your style</button></div>
+<section><div class="w grid tst">${[['Arrived in two days and the fit was right. The Linen Wrap is my new weekend dress.','Sophia L.'],['Easy returns made me confident to order a size up. Great for office days.','Meera K.'],['Wore the Anarkali to a wedding and got asked where it was from.','Ananya R.']].map(t=>`<div class="box"><p class="serif" style="font-size:20px;margin:0 0 10px">“${t[0]}”</p><span class="mut">${t[1]}</span></div>`).join('')}</div></section>`}
+function shop(){let l=P.filter(p=>(F.cat=='all'||(F.cat=='new'?p.nw:p.cat==F.cat))&&p.p<=F.max&&(!F.color||p.c.includes(F.color))&&(!F.q||(p.n+p.cat+p.st).toLowerCase().includes(F.q.toLowerCase())));
+if(F.sort=='lo')l.sort((a,b)=>a.p-b.p);if(F.sort=='hi')l.sort((a,b)=>b.p-a.p);const cs=[...new Set(P.flatMap(p=>p.c))];
+return`<section><div class="w"><h2>${CATS.find(c=>c[0]==F.cat)[1]}</h2><div class="shop" style="margin-top:18px"><div class="f"><h4 style="margin-top:0">Category</h4><div class="chips">${CATS.map(c=>`<button class="chip ${F.cat==c[0]?'on':''}" onclick="F.cat='${c[0]}';render()">${c[1]}</button>`).join('')}</div><h4>Size</h4><div class="chips">${SZ.map(s=>`<button class="chip ${F.size==s?'on':''}" onclick="F.size=F.size=='${s}'?'':'${s}';render()">${s}</button>`).join('')}</div><h4>Colour</h4><div class="chips">${cs.map(c=>`<button class="sw ${F.color==c?'on':''}" title="${CN[c]}" aria-label="${CN[c]}" style="background:${c}" onclick="F.color=F.color=='${c}'?'':'${c}';render()"></button>`).join('')}</div><h4>Up to ${inr(F.max)}</h4><input type="range" min="1500" max="7000" step="100" value="${F.max}" aria-label="Max price" onchange="F.max=+this.value;render()"><h4>Sort</h4><select onchange="F.sort=this.value;render()"><option value="rec">Recommended</option><option value="lo" ${F.sort=='lo'?'selected':''}>Price: low to high</option><option value="hi" ${F.sort=='hi'?'selected':''}>Price: high to low</option></select></div><div>${l.length?`<div class="grid prods" style="grid-template-columns:repeat(auto-fill,minmax(190px,1fr))">${l.map(card).join('')}</div>`:`<p class="mut">No dresses match these filters. Try a higher price or clear the colour.</p><button class="btn o" onclick="F={cat:'all',size:'',color:'',max:7000,q:'',sort:'rec'};render()">Clear filters</button>`}</div></div></div></section>`}
+function pdp(id){const p=P.find(x=>x.id==id);sel[id]=sel[id]||{s:'M',c:0};const v=sel[id];
+return`<section><div class="w"><a class="mut" href="#/shop">← Back to shop</a><div class="pd" style="margin-top:14px"><div class="pic">${pic(p,v.c)}</div><div><h1 style="font-size:44px">${p.n}</h1><div class="price">${inr(p.p)}</div><p class="mut">A ${p.st} ${p.cat} dress made for ${p.oc}. Soft, lined and cut to move with you.</p><div class="sel"><div><b>Colour: ${CN[p.c[v.c]]}</b><div class="chips" style="margin-top:8px">${p.c.map((c,i)=>`<button class="sw ${v.c==i?'on':''}" aria-label="${CN[c]}" style="background:${c}" onclick="sel[${id}].c=${i};render()"></button>`).join('')}</div></div><div><b>Size</b><div class="chips" style="margin-top:8px">${SZ.map(s=>`<button class="chip ${v.s==s?'on':''}" onclick="sel[${id}].s='${s}';render()">${s}</button>`).join('')}</div></div></div><div style="display:flex;gap:12px"><button class="btn" onclick="add(${id},sel[${id}].s,sel[${id}].c);drawer(1)">Add to cart</button><button class="btn o" onclick="tw(${id})">${wish.has(id)?'♥ Saved':'♡ Save'}</button></div></div></div><h2 style="margin:40px 0 18px">You may also like</h2><div class="grid prods">${P.filter(x=>x.cat==p.cat&&x.id!=id).slice(0,4).map(card).join('')}</div></div></section>`}
+function wl(){const l=P.filter(p=>wish.has(p.id));return`<section><div class="w"><h2>Wishlist</h2><div style="margin-top:20px">${l.length?`<div class="grid prods">${l.map(card).join('')}</div>`:'<p class="mut">Nothing saved yet. Tap the heart on any dress to keep it here.</p><button class="btn" onclick="go(\'#/shop\')">Shop dresses</button>'}</div></div></section>`}
+function style(){const ch=(k,a)=>a.map(x=>`<button class="chip ${S[k]==x[0]?'on':''}" onclick="S.${k}='${x[0]}';render()">${x[1]}</button>`).join('');
+let res='';if(S.st&&S.oc&&S.bud){const[lo,hi]={a:[0,2500],b:[2500,4500],c:[4500,1e9]}[S.bud];let l=P.filter(p=>p.oc==S.oc&&p.p>=lo&&p.p<hi);const fb=!l.length;if(fb)l=P.filter(p=>p.p>=lo&&p.p<hi);l=l.map(p=>({...p,sc:(p.st==S.st?2:0)+p.nw,why:(p.st==S.st?`Matches your ${S.st} style`:`Closest ${S.st} alternative`)+(fb?' · nearest occasion':` · right for ${S.oc}`)})).sort((a,b)=>b.sc-a.sc).slice(0,8);res=l.length?`<h2 style="margin:36px 0 18px">Picked for you</h2><div class="grid prods">${l.map(card).join('')}</div>`:'<p class="mut">Nothing in that budget yet. Try a different range.</p>'}
+return`<section><div class="w"><h2>Find your style</h2><p class="mut">Three quick choices and we'll show dresses that fit.</p><div class="box grid" style="gap:16px;margin-top:18px"><div><b>Style</b><div class="chips" style="margin-top:8px">${ch('st',[['boho','Boho'],['minimal','Minimal'],['glam','Glam'],['classic','Classic']])}</div></div><div><b>Occasion</b><div class="chips" style="margin-top:8px">${ch('oc',[['work','Work'],['brunch','Brunch'],['party','Party'],['festive','Festive']])}</div></div><div><b>Budget</b><div class="chips" style="margin-top:8px">${ch('bud',[['a','Under ₹2,500'],['b','₹2,500 – ₹4,500'],['c','Above ₹4,500']])}</div></div></div>${res}</div></section>`}
+function checkout(){const T=tot();if(!cart.length)return'<section><div class="w"><h2>Checkout</h2><p class="mut">Your cart is empty.</p><button class="btn" onclick="go(\'#/shop\')">Shop dresses</button></div></section>';
+return`<section><div class="w"><h2>Checkout</h2><div class="pd" style="margin-top:20px;align-items:start"><div class="box form"><h3>Delivery details</h3><div class="two"><input placeholder="Full name" aria-label="Full name" id="nm"><input placeholder="Phone" aria-label="Phone"></div><input placeholder="Address" aria-label="Address"><div class="two"><input placeholder="City" aria-label="City"><input placeholder="PIN code" aria-label="PIN code"></div><h3 style="margin-top:8px">Payment</h3><label><input type="radio" name="pm" checked style="width:auto"> UPI / Card / Netbanking</label><label><input type="radio" name="pm" style="width:auto"> Cash on delivery</label></div><div class="box"><h3>Order summary</h3>${cart.map(i=>{const p=P.find(x=>x.id==i.id);return`<div class="tot"><span>${p.n} (${i.cn}, ${i.s}) × ${i.q}</span>${inr(p.p*i.q)}</div>`}).join('')}<div class="tot"><span>Subtotal</span>${inr(T.sub)}</div>${T.d?`<div class="tot"><span>Discount</span>−${inr(T.d)}</div>`:''}<div class="tot"><span>Delivery</span>${T.sh?inr(T.sh):'Free'}</div><div class="tot g"><span>Total</span>${inr(T.t)}</div><button class="btn" style="width:100%;margin-top:14px" onclick="place()">Place order</button><p class="pill">Prototype: no real payment is taken.</p></div></div></div></section>`}
+let placing=false;
+async function place(){
+  if(placing)return;placing=true;
+  const f=[...document.querySelectorAll('.box.form input:not([type=radio])')].map(i=>i.value);
+  try{
+    const d=await api('/api/orders',{
+      items:cart.map(i=>({productId:i.id,colour:i.cn,size:i.s,qty:i.q})),
+      coupon:coupon&&coupon.code,
+      paymentMethod:document.querySelectorAll('input[name=pm]')[1].checked?'cod':'online',
+      customer:{name:f[0],phone:f[1],address:f[2],city:f[3],pincode:f[4]}
+    });
+    cart=[];coupon=null;go('#/done/'+d.orderNo);
+  }catch(e){toast(e.message)}
+  finally{placing=false}
+}
+function render(){const[,r,a]=location.hash.slice(1).split('/');const nv={shop:F.cat,style:'style',wishlist:'wishlist'};
+$('#nav').innerHTML=[['casual','Casual'],['office','Office'],['party','Party'],['ethnic','Ethnic'],['new','New arrivals']].map(c=>`<a href="#/shop" class="${r=='shop'&&F.cat==c[0]?'on':''}" onclick="F.cat='${c[0]}';F.q='';render()">${c[1]}</a>`).join('')+`<a href="#/style" class="${r=='style'?'on':''}">Find your style</a>`;
+$('#wc').textContent=wish.size;$('#cc').textContent=cart.reduce((n,i)=>n+i.q,0);
+$('#app').innerHTML=r=='shop'?shop():r=='p'?pdp(a):r=='wishlist'?wl():r=='style'?style():r=='checkout'?checkout():r=='done'?`<section><div class="w" style="text-align:center;max-width:520px"><div class="moon" style="width:110px;margin:0 auto 20px;box-shadow:inset 22px -4px 0 0 var(--tan)"></div><h2>Thank you, order ${a} is placed</h2><p class="mut">Please note your order number.</p><button class="btn" onclick="go('#/')">Continue shopping</button></div></section>`:home()}
+async function load(){
+  try{
+    const list=await api('/api/products');
+    list.forEach(p=>p.colors.forEach(n=>{COLOURS[n]=COLOURS[n]||'#bbbbbb'}));
+    P=list.map(p=>({id:p.id,n:p.name,cat:p.category,p:p.price,st:p.style,oc:p.occasion,c:p.colors.map(n=>COLOURS[n]),nw:p.isNew,r:p.rating,cn:p.colors,imgs:p.photos||{}}));
+    addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+    render();
+  }catch(e){$('#app').innerHTML='<section><div class="w"><p>Could not load the dresses. Check that the server is running, then refresh.</p></div></section>'}
+}
+load();
+</script></body></html>
